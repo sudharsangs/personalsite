@@ -13,9 +13,9 @@ import ProjectPageLayout, {
   FeatureList,
   InfoCard,
   OutcomeList,
-  ProjectImageGallery,
   ProjectSection,
 } from "@/components/modules/project-page-layout";
+import ProjectCarousel from "@/components/modules/project-carousel";
 
 export const metadata: Metadata = {
   title: "FactoStack Manufacturing Platform | Sudharsan GS",
@@ -77,28 +77,34 @@ const results = [
 
 const screenshots = [
   {
-    url: "/projects/personal/factostack-platform/executive-dashboard.png",
+    url: "/projects/personal/factostack-platform/executive-dashboard-collapsed.png",
     alt: "FactoStack executive dashboard",
     caption:
-      "Owner-level summary across revenue, production, approvals, and top customers.",
+      "One owner view for revenue, active orders, production status, and operational alerts.",
   },
   {
-    url: "/projects/personal/factostack-platform/production-dashboard.png",
-    alt: "FactoStack production dashboard",
+    url: "/projects/personal/factostack-platform/production-planning-collapsed.png",
+    alt: "FactoStack demand and production planning screen",
     caption:
-      "Production-specific KPIs and throughput views for order execution.",
+      "Demand planning turns open orders into batch requirements, material needs, and a weekly schedule.",
   },
   {
-    url: "/projects/personal/factostack-platform/inventory-dashboard.png",
-    alt: "FactoStack inventory dashboard",
+    url: "/projects/personal/factostack-platform/production-wip-collapsed.png",
+    alt: "FactoStack production work in progress board",
     caption:
-      "Inventory visibility with category-level values and low-stock alerts.",
+      "A live WIP board keeps planned, in-progress, quality-check, and completed orders visible to the factory team.",
   },
   {
-    url: "/projects/personal/factostack-platform/purchase-orders.png",
-    alt: "FactoStack purchase orders screen",
+    url: "/projects/personal/factostack-platform/inventory-overview-collapsed.png",
+    alt: "FactoStack inventory overview dashboard",
     caption:
-      "Procurement workflows with PO tracking and ITC/MSME-related signals.",
+      "Inventory health brings stock position, shortfalls, incoming coverage, and expiry risk together.",
+  },
+  {
+    url: "/projects/personal/factostack-platform/purchase-orders-collapsed.png",
+    alt: "FactoStack purchase order management screen",
+    caption:
+      "Purchasing tracks vendors, delivery dates, receipt status, ITC checks, and MSME compliance signals.",
   },
 ];
 
@@ -111,14 +117,7 @@ export default function FactoStackPlatformPage() {
       date="2025-2026"
       liveUrl="https://app.factostack.com"
     >
-      <div className="relative w-full h-[280px] md:h-[380px] mb-16 rounded-2xl overflow-hidden border border-primary/20 bg-muted">
-        <Image
-          src="/projects/personal/factostack-platform/executive-dashboard.png"
-          alt="FactoStack executive dashboard"
-          fill
-          className="object-cover object-top"
-        />
-      </div>
+      <ProjectCarousel images={screenshots} label="Inside FactoStack" />
 
       <ProjectSection title="Tech Stack" icon={<Layers className="w-5 h-5" />}>
         <div className="flex flex-wrap gap-3">
@@ -228,13 +227,6 @@ export default function FactoStackPlatformPage() {
           exploration across modules, while product decisions, tradeoffs, and
           final code review stayed with me.
         </p>
-      </ProjectSection>
-
-      <ProjectSection
-        title="Selected Screens"
-        icon={<Layers className="w-5 h-5" />}
-      >
-        <ProjectImageGallery images={screenshots} columns={2} />
       </ProjectSection>
 
       <ProjectSection

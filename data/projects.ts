@@ -2,10 +2,32 @@ import { Projects } from "@/types/projects";
 
 export const projects: Projects = [
   {
-    title: "FactoStack Manufacturing Platform",
+    title: "FactoStack",
     description:
-      "Built the core operations platform for Indian MSMEs at FactoStack, turning Excel, WhatsApp, WIP, procurement, GST, and compliance-heavy factory workflows into one multi-module product.",
-    image: "/projects/personal/factostack-platform/executive-dashboard.png",
+      "FactoStack is an ERP I built for manufacturers in India. It covers sales, purchasing, inventory, production, quality, finance and accounting",
+    image: "/projects/personal/factostack-platform/executive-dashboard-collapsed.png",
+    additionalImages: [
+      {
+        url: "/projects/personal/factostack-platform/executive-dashboard-collapsed.png",
+        alt: "FactoStack executive dashboard",
+      },
+      {
+        url: "/projects/personal/factostack-platform/production-planning-collapsed.png",
+        alt: "FactoStack demand and production planning",
+      },
+      {
+        url: "/projects/personal/factostack-platform/production-wip-collapsed.png",
+        alt: "FactoStack production work in progress board",
+      },
+      {
+        url: "/projects/personal/factostack-platform/inventory-overview-collapsed.png",
+        alt: "FactoStack inventory dashboard",
+      },
+      {
+        url: "/projects/personal/factostack-platform/purchase-orders-collapsed.png",
+        alt: "FactoStack purchase order management",
+      },
+    ],
     technologies: [
       {
         name: "React",
@@ -24,15 +46,7 @@ export const projects: Projects = [
         icon: "/skills/postgres.svg",
       },
       {
-        name: "Amazon Lightsail Instance",
-        icon: "/skills/lightsail.svg",
-      },
-      {
-        name: "Amazon Lightsail DB",
-        icon: "/skills/lightsail.svg",
-      },
-      {
-        name: "Amazon Lightsail Storage",
+        name: "Amazon Lightsail",
         icon: "/skills/lightsail.svg",
       },
       {

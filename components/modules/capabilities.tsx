@@ -89,7 +89,7 @@ export default function Capabilities() {
           I work across the stack
         </h2>
         <p className="mt-5 max-w-3xl text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">
-          Most of my work is on web applications. I`&apos;ve worked across
+          Most of my work is on web applications. I&apos;ve worked across
           frontend,backend, databases and infrastructure.
         </p>
       </div>

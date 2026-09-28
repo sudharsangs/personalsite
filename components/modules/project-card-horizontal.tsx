@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import type { Project } from "@/types/projects";
+import ProjectCarousel from "./project-carousel";
 
 interface Props extends Project {
   index: number;
@@ -14,13 +15,16 @@ const typeLabels = {
   independent: "Freelance project",
 };
 
-export default function ProjectCardHorizontal({ title, description, image, technologies, type, path, company, reverse = false }: Props) {
+export default function ProjectCardHorizontal({ title, description, image, additionalImages, technologies, type, path, company, reverse = false }: Props) {
   const external = Boolean(path && /^https?:\/\//.test(path));
+  const hasCarousel = Boolean(additionalImages && additionalImages.length > 1);
   return (
     <article className="surface overflow-hidden">
-      <div className={`grid md:grid-cols-2 ${reverse ? "md:[&>*:first-child]:order-2" : ""}`}>
+      <div className={`grid ${hasCarousel ? "md:grid-cols-[1.18fr_0.82fr]" : "md:grid-cols-2"} ${reverse ? "md:[&>*:first-child]:order-2" : ""}`}>
         <div className="relative min-h-56 bg-muted sm:min-h-72">
-          {image ? (
+          {hasCarousel && additionalImages ? (
+            <ProjectCarousel images={additionalImages} label={`${title} screens`} compact />
+          ) : image ? (
             <Image src={image} alt={`${title} interface screenshot`} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
           ) : (
             <div className="flex h-full min-h-56 items-center justify-center p-8 font-serif text-3xl text-muted-foreground">{title}</div>
