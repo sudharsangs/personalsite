@@ -4,7 +4,7 @@ import ProjectCardHorizontal from "./project-card-horizontal";
 import type { Projects } from "@/types/projects";
 
 export default function ProjectsPreview({ projects }: { projects: Projects }) {
-  const featured = ["factostack-platform", "molotov-program-list-pages", "quickpicks"]
+  const featured = ["factostack-platform", "insights", "molotov-program-list-pages", "quickpicks"]
     .map((slug) => projects.find((project) => project.slug === slug))
     .filter(Boolean) as Projects;
   return (
