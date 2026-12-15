@@ -26,7 +26,7 @@ const groups = [
     navLabel: "My products",
     title: "Products I’ve built myself",
     description: "These include FactoStack, a manufacturing platform with paying customers, and smaller tools built to solve problems I ran into.",
-    projects: pick(["factostack-platform", "factostack-website", "form-to-sheets"]),
+    projects: pick(["factostack-platform", "insights", "factostack-website", "form-to-sheets"]),
   },
   {
     id: "independent-projects",
