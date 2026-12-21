@@ -70,6 +70,24 @@ export const projects: Projects = [
     },
   },
   {
+    title: "Insights",
+    description:
+      "An independent publication of sourced maps, trackers and research that connects India's growth announcements to the land, roads and estates they depend on.",
+    image: "/projects/personal/insights/cover.jpg",
+    technologies: [
+      { name: "Svelte", icon: "/skills/svelte.png" },
+      { name: "TypeScript", icon: "/skills/typescript.svg" },
+      { name: "TailwindCSS", icon: "/skills/tailwind.svg" },
+      { name: "Python", icon: "/skills/python.svg" },
+      { name: "NodeJS", icon: "/skills/nodejs.svg" },
+    ],
+    liveUrl: "https://insights.sudharsangs.in",
+    path: "/projects/personal/insights",
+    slug: "insights",
+    type: "personal",
+    date: "2026",
+  },
+  {
     title: "QuickPicks by Unlocker",
     description:
       "Built a mobile-first sports picks product for creating, selling, and delivering paid picks in seconds with instant checkout, creator bio pages, and analytics.",
